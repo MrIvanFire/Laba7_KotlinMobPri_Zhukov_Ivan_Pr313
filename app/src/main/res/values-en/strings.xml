@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notes</string>
+    <string name="notes_title">Notes / Zhukov</string>
+    <string name="fab_add">Add</string>
+    <string name="note_new_title">New note</string>
+    <string name="note_hint">Note text</string>
+    <string name="note_save">Save</string>
+    <string name="note_cancel">Cancel</string>
+    <string name="search">Search</string>
+    <string name="menu">Menu</string>
+    <string name="empty_notes">No notes</string>
+    <string name="number">1</string>
+
+</resources>

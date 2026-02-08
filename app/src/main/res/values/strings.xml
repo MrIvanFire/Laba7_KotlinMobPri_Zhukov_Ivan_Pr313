@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Заметки</string>
+    <string name="notes_title">Заметки / Жуков</string>
+    <string name="fab_add">Добавить</string>
+    <string name="note_new_title">Новая заметка</string>
+    <string name="note_hint">Текст заметки</string>
+    <string name="note_save">Сохранить</string>
+    <string name="note_cancel">Отмена</string>
+    <string name="search">Поиск</string>
+    <string name="menu">Меню</string>
+    <string name="empty_notes">Нет заметок</string>
+    <string name="number">1</string>
+</resources>
